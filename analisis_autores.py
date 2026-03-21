@@ -165,7 +165,7 @@ def limpiar_datos(df):
     # Esto ayuda a quitar registros incorrectos como letras sueltas
     df_limpio = df_limpio[df_limpio["nombre"].str.len() > 2]
     print("\n===== DESPUÉS DE ELIMINAR NOMBRES MUY CORTOS =====")
-    print(df_limpio.to_string())
+    print(df_limpio.r())
 
     # ----------------------------------------------------------
     # ELIMINAR DUPLICADOS
